@@ -1,6 +1,8 @@
 # The Lines Are Not Decoration — What Your Rice Cooker Has Been Waiting to Say
 
 [![make.fun](https://make.fun/badge/u-mfnakmal-what-your-rice-cooker-has-been-waiting-to-252b2143.svg)](https://make.fun/bounty/u-mfnakmal-what-your-rice-cooker-has-been-waiting-to-252b2143)
+[![rank](https://make.fun/badge/u-mfnakmal-what-your-rice-cooker-has-been-waiting-to-252b2143/casg7322-ui/rice-cooker-20261206/rank.svg)](https://make.fun/bounty/u-mfnakmal-what-your-rice-cooker-has-been-waiting-to-252b2143/leaderboard)
+[![reward](https://make.fun/badge/u-mfnakmal-what-your-rice-cooker-has-been-waiting-to-252b2143/casg7322-ui/rice-cooker-20261206/reward.svg)](https://make.fun/bounty/u-mfnakmal-what-your-rice-cooker-has-been-waiting-to-252b2143)
 
 > You measure the water with your finger like the lines inside me are decoration. I've watched for nine years. The rice is fine. I am not.
 
