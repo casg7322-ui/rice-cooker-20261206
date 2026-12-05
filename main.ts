@@ -19,6 +19,10 @@ if (confession.trim() === "") {
 if (confession.includes("\n") || confession.includes("\r")) {
   throw new Error("entry.txt must be a single line");
 }
+// Voice check: the line must speak as the cooker, in first person.
+if (!confession.includes(" me ") && !confession.includes(" I ")) {
+  throw new Error("confession must speak in the cooker's own voice");
+}
 
 // Only the kit output directory is writable in the grader; never write
 // relative to the current working directory.
